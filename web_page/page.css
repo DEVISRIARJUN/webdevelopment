@@ -1,0 +1,89 @@
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box;
+    font-family : sans-serif;
+}
+.navbar{
+    padding : 10px;
+    display : flex;
+    align-items : center;
+    justify-content : space-between;
+    padding : 3px;
+}
+.navbar a {
+    text-decoration : none;
+    color : black;
+    padding : 10px 20px;
+}
+.hero{
+    height : 90vh;
+    /* border:10px solid green; */
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background-image:url("https://www.w3schools.com/w3images/architect.jpg");
+    background-repeat:no-repeat;
+    background-size:cover;
+}
+.hero h1 {
+    font-size: 70px;
+    color: white;
+}
+
+header {
+    font-size: 40px;
+    margin-left: 30px;
+}
+
+.projects {
+    padding: 30px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 1em;
+}
+
+.projects img {
+    width: 100%;
+}
+
+
+.contact {
+    padding: 30px;
+}
+
+
+
+.contact form input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+.contact form input[type="submit"] {
+    background-color: black;
+    color: white;
+    width: fit-content;
+}
+
+footer {
+    background-color: black;
+    color: white;
+
+    text-align: center;
+    padding: 3em;
+}
+.contact form input[type="submit"]:hover {
+    background-color:white;
+    color:black;
+    
+
+}
+.hero mark{
+    background-color:rgb(50, 78, 168);
+}
+.navbar a:hover{
+    background-color: rgba(52, 92, 94, 0.486);
+    color : rgb(0, 0, 0);
+}

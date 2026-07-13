@@ -1,0 +1,18 @@
+.container{
+    color : red;
+}
+.container2{
+    color : brown;
+}
+ol{
+    color : darkgreen;
+}
+.stream{
+    color : violet;
+}
+.kamboj{
+    color : darkcyan;
+}
+*{
+    background-color: blueviolet;
+}

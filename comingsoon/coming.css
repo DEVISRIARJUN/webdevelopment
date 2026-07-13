@@ -1,0 +1,21 @@
+h1{
+    text-align:center;
+    margin-top:250px;
+}
+.days{
+    text-align:center;
+    color:black;
+}
+.end{
+    margin-top:250px;
+    color:white;
+}
+body{
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo_z3IKjXa5IHZPsbeR0aOEzndnxM8Ng8R_Ik1YmvycA&s=10");
+    background-repeat:no-repeat;
+    background-size: cover;
+
+}
+p{
+    color:white;
+}

@@ -1,0 +1,26 @@
+*{
+    margin:0px;
+}
+.navbar{
+    border:1px solid violet;
+    padding:20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border:100em;
+    background-color:brown;
+}
+.navbar a{
+    text-decoration: none;
+    border:2px solid black;
+    padding:5px 20px;
+    border-radius: 20px;
+    background-color: black;
+    color:white;
+
+
+}
+.navbar a:hover{
+    background-color: rgb(255, 106, 0);
+    color:black;
+}

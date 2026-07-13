@@ -1,0 +1,31 @@
+h1 {
+    color : red;
+}
+h2 {
+    color : green;
+}
+h3 {
+    color : yellow;
+}
+img{
+    width : 500px;
+}
+*{
+    background-color :brown; 
+}
+.container{
+    color:blueviolet;
+}
+.para{
+    color : pink;
+    width : 50%;
+    border : 10px solid blue;
+    padding: 30px;
+    margin : 100px;
+    text-align : left;
+    text-align : right;
+    background-color : yellow;
+    background-image : url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu5-RFlA4mqF2E9EV5Fk0V0s38d_IW081RMffpjjJhfnOVdKPWvsUNaJvZNV4Jjj96IdJS4cgGfgExPoFX3tjiYcveZRCLZUpPePuA1OvE&s=10");
+    background-size: cover;
+    text-align : justify;
+}
