@@ -1,0 +1,74 @@
+.square{
+    border:1px solid black;
+    height:200px;
+    width:200px;
+}
+.rectangle{
+    border:1px solid black;
+    width:700px;
+    height:400px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFrxhlSj6w5G_5W8W7hZOrK5_UF2X557FNq1pDD3sNMw&s=10);
+    background-repeat:no-repeat;
+    background-image:cover;
+}
+.circle{
+    border:1px solid black;
+    width: 600px;
+    height:600px;
+    border-radius:500px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmQbW6TDEAiGAeFz2u3v-dHdoe4DrHmCHy9Rpb0dd9JYS-vN5eZb5VDhETITZhQxh-Up88IC9Z0B1TqnEZxZXijcpE5JYABbTL8SVhOHHm&s=10);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.large_rect{
+    border:1px solid black;
+    width :1340px;
+    height: 300px;
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+
+}
+.squ1{
+    border:1px solid black;
+    width:150px;
+    height:150px;
+    padding:30px;
+    margin:42px;
+    margin-bottom:10px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVib9cF3eEykSGcQWRBIYMe-sy2_XUJHUIfS0GuSy0Hg&s=10);
+}
+.squ2{
+    border:1px solid red;
+    width:150px;
+    height:150px;
+    padding:30px;
+    margin:42px;
+    margin-bottom:10px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVib9cF3eEykSGcQWRBIYMe-sy2_XUJHUIfS0GuSy0Hg&s=10);
+}
+
+.squ3{
+    border:1px solid green;
+    width:150px;
+    height:150px;
+    padding:30px;
+    margin:42px;
+    margin-bottom:10px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVib9cF3eEykSGcQWRBIYMe-sy2_XUJHUIfS0GuSy0Hg&s=10);
+}
+
+.squ4{
+    border:1px solid brown;
+    width:150px;
+    height:150px;
+    padding:30px;
+    margin:42px;
+    margin-bottom:10px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVib9cF3eEykSGcQWRBIYMe-sy2_XUJHUIfS0GuSy0Hg&s=10);
+}
+
+@media(max-width:768px){
+    .large_rect{
+        grid-template-columns: 1fr 1fr;
+    }
+}
